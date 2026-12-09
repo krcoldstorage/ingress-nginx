@@ -8,8 +8,10 @@
 >
 > | Ingress NGINX Version | Go(lang) Version | Alpine Version | NGINX Version |
 > | --------------------- | ---------------- | -------------- | ------------- |
+> | `v1.18.2`             | `1.27.5`         | `3.24.4`       | `1.31.11`     |
 > | `v1.18.1`             | `1.27.4`         | `3.24.4`       | `1.31.10`     |
 > | `v1.18.0`             | `1.27.4`         | `3.24.4`       | `1.31.9`      |
+> | `v1.17.3`             | `1.27.5`         | `3.24.4`       | `1.30.9`      |
 > | `v1.17.2`             | `1.27.4`         | `3.24.4`       | `1.30.8`      |
 > | `v1.17.1`             | `1.27.4`         | `3.24.4`       | `1.30.7`      |
 >
@@ -22,9 +24,9 @@
 >   image:
 >     registry: ghcr.io
 >     image: krcoldstorage/ingress-nginx/ingress-nginx-controller
->     tag: v1.18.1
->     digest: sha256:609d1db48e53ce33070dd42b93324edb834cb35ae912ab5d348d6046b8030746
->     digestChroot: sha256:039d8834b33b1cd0e5d8f0fff0986093ede4641b46b0f2697372ee933d4c1555
+>     tag: v1.18.2
+>     digest: sha256:9201a8a5ed3eba9eec5aa9bc19d29dc605c393291ea426492339de4f4516b5db
+>     digestChroot: sha256:4b5ab9527eb1dda1b8b81a0cd9d0646eb52d57b23d3454a0b9af947dbeb9be28
 > ```
 
 # Ingress NGINX Retirement
