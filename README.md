@@ -25,8 +25,8 @@
 >     registry: ghcr.io
 >     image: krcoldstorage/ingress-nginx/ingress-nginx-controller
 >     tag: v1.18.2
->     digest: sha256:9201a8a5ed3eba9eec5aa9bc19d29dc605c393291ea426492339de4f4516b5db
->     digestChroot: sha256:4b5ab9527eb1dda1b8b81a0cd9d0646eb52d57b23d3454a0b9af947dbeb9be28
+>     digest: sha256:4b5ab9527eb1dda1b8b81a0cd9d0646eb52d57b23d3454a0b9af947dbeb9be28
+>     digestChroot: sha256:9201a8a5ed3eba9eec5aa9bc19d29dc605c393291ea426492339de4f4516b5db
 > ```
 
 # Ingress NGINX Retirement
